@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GastosMensuales" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#582B88</item>
+        <item name="android:statusBarColor">#582B88</item>
+    </style>
+</resources>

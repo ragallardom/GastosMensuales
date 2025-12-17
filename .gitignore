@@ -1,0 +1,18 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.vscode/
+
+# Exclude docs folder as requested
+/docs
+
+# Project exclude paths
+/app/build/
+/app/build/intermediates/javac/debug/classes/
